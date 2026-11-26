@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: acchub-telegram-bot
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python3 bot.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ACCHUB_API_KEY
+        sync: false
+      - key: OTP_POLL_SECONDS
+        value: "10"
+      - key: OTP_WAIT_MINUTES
+        value: "20"
